@@ -1,0 +1,17 @@
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-5deg); }
+  50% { transform: rotate(5deg); }
+}
+
+@keyframes zoom {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+.icon-wiggle {
+  animation: wiggle 1s infinite;
+}
+
+.icon-zoom {
+  animation: zoom 1.5s infinite;
+}

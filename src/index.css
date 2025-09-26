@@ -1,0 +1,222 @@
+@import "tailwindcss";
+/* src/index.css */
+@import url("https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Open+Sans:ital,wght@0,300..800;1&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+
+}
+
+/* rest of your CSS */
+/* ✅ Now your custom styles */
+* {
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  font-family: var(--Poppins-font);
+}
+
+:root {
+  --prim-color: #066dca;
+  --prim-light: #f3f9ff;
+  --text-color: #222e48;
+  --para-color: #404a60;
+  --secondary-color: #f37739;
+  --white: #fff;
+  --black: #000;
+  --charkraPetch-font: "Chakra Petch", sans-serif;
+  --Inter-font: "Inter", sans-serif;
+  --Unbounded-font: "Unbounded", sans-serif;
+  --Sora-font: "Sora", sans-serif;
+  --transition-fast: 0.3s ease-in-out;
+  --transition-slow: 0.5s ease-in-out;
+}
+
+.sora-font {
+  font-family: var(--Sora-font);
+}
+
+.Poppins-font {
+  font-family: var(--Poppins-font);
+}
+
+.inter-font {
+  font-family: var(--Inter-font);
+}
+
+.chaikrapetch-font {
+  font-family: var(--charkraPetch-font);
+}
+
+.Unbounded-font {
+  font-family: var(--Unbounded-font);
+}
+
+body {
+  overflow: hidden;
+}
+
+.element1 {
+  animation: rotation 8s linear infinite;
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.element2 {
+  animation: scaling 8s linear infinite;
+}
+
+@keyframes scaling {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(0.5);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* nav */
+/* 🌟 Nav.css */
+a {
+  color: rgb(22, 22, 22);
+  text-decoration: none;
+}
+
+a:hover {
+  color: #d1d5db;
+  /* Tailwind gray-300 */
+}
+
+/* Logo font */
+.nav-logo {
+  font-family: var(--Unbounded-font);
+}
+
+/* Desktop menu */
+.nav-menu li a {
+  font-family: var(--Sora-font);
+  position: relative;
+  z-index: 10;
+}
+
+/* Hover underline background */
+.nav-menu li::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  background-color: var(--prim-color);
+  transition: var(--transition-fast);
+  z-index: 0;
+}
+
+.nav-menu li:hover::after {
+  height: 100%;
+}
+
+/* Sidebar */
+.sidebar {
+  height: 100%;
+  width: 60%;
+  max-width: 320px;
+  box-shadow: -10px 0 20px #00000041;
+  position: fixed;
+  top: 0;
+  left: -100%;
+  z-index: 999;
+  padding: 30px;
+  background-color: var(--white);
+  transition: all 0.5s ease-in-out;
+  overflow-y: auto;
+}
+
+/* Active sidebar (open) */
+.sidebar.active {
+  left: 0;
+}
+
+/* Sidebar links */
+.sidebar ul li a {
+  font-family: var(--charkraPetch-font);
+  display: block;
+  font-weight: 600;
+  font-size: 18px;
+  text-transform: uppercase;
+  padding: 10px 0;
+  border-bottom: 1px solid #e5e7eb;
+  color: var(--text-color);
+  transition: color var(--transition-fast);
+}
+
+.sidebar ul li a:hover {
+  color: var(--prim-color);
+}
+
+/* Close button */
+.close-btn {
+  color: var(--text-color);
+  transition: color var(--transition-fast);
+}
+
+.close-btn:hover {
+  color: var(--prim-color);
+}
+
+/* Scrollbar styling */
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: var(--prim-color);
+  border-radius: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: #f3f4f6;
+}
+
+/* @media screen and (max-width:991.98px) { .sidebar{ width: 30%; } } @media screen and (max-width:767.98px) { .sidebar{ width: 35%; } } @media screen and (max-width:551.98px) { .sidebar{ width: 100%; } } */
+/* Index Section */
+.hero {
+  background-image: url(../src/assets/Images/hero-bg.png);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 350px;
+  background-image: url(./assets/Images/cloud-shap-img1.png);
+}
+
+@media screen and (max-width:767.98px) {
+  .hero::after {
+    height: 250px;
+  }
+}
+

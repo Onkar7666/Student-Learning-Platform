@@ -1,0 +1,75 @@
+* {}
+
+.divs {
+    background-image: url(../assets/Home/HomeBg.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+/* Small devices (max-width: 640px) */
+@media (max-width: 640px) {
+    .divs {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 0;
+        height: 190px;
+        /* or your default height */
+        padding: 10px;
+
+        flex-direction: column;
+        /* stack content vertically */
+        /* margin-top: 75px;      */
+        height: auto;
+        /* adjust height for mobile */
+        padding: 98px;
+    }
+}
+
+/* Medium devices (641px - 768px) */
+@media (min-width: 641px) and (max-width: 768px) {
+    .divs {
+        flex-direction: column;
+        margin-top: 90px;
+        height: auto;
+    }
+}
+
+.scrollable-div {
+  height: 100vh;          /* Full viewport height */
+  overflow-y: auto;        /* Enable vertical scrollbar */
+  scrollbar-width: thin;   /* Firefox */
+  scrollbar-color: #076dcb #f0f0f0; /* Thumb and track color */
+}
+
+/* Chrome, Edge, Safari */
+.scrollable-div::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scrollable-div::-webkit-scrollbar-track {
+  background: #f0f0f0;
+}
+
+.scrollable-div::-webkit-scrollbar-thumb {
+  background-color: #076dcb;
+  border-radius: 10px;
+  border: 2px solid #f0f0f0;
+}
+
+@keyframes spin-slow {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+.animate-spin-slow {
+  animation: spin-slow 4s linear infinite;
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-5deg); }
+  50% { transform: rotate(5deg); }
+}
+.animate-wiggle {
+  animation: wiggle 1s ease-in-out infinite;
+}
